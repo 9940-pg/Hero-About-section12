@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SaaS Company - Modern Software Solutions</title>
+    <!-- Google Fonts - Poppins -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+        <!-- AOS Animation Library -->
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+    </style>
+</head>
+<body class="font-poppins bg-white">
+
+    <!-- 🌐 Header -->
+<header class="w-full fixed top-0 left-0 bg-white/90 backdrop-blur-md shadow-md z-50">
+  <div class="container mx-auto px-6 sm:px-8 md:px-12 flex items-center justify-between h-20">
+    
+    <!-- Logo / Brand -->
+    <a href="#" class="text-2xl font-bold text-blue-600 hover:text-blue-700 transition-colors">
+      JupiterX
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden md:flex space-x-8 items-center">
+      <a href="#home" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">Home</a>
+      <a href="#services" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">Services</a>
+      <a href="#about" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">About</a>
+      <a href="#contact" class="text-gray-700 hover:text-blue-600 transition-colors font-medium">Contact</a>
+      <a href="#login" class="px-4 py-2 bg-blue-600 text-white rounded-full hover:bg-blue-700 transition duration-300 font-medium">
+        Sign In
+      </a>
+    </nav>
+
+    <!-- Mobile Hamburger Menu -->
+    <div class="md:hidden">
+      <button id="menu-btn" class="text-gray-700 focus:outline-none">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2"
+          viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+    <a href="#home" class="block px-6 py-3 text-gray-700 hover:bg-blue-50 transition">Home</a>
+    <a href="#services" class="block px-6 py-3 text-gray-700 hover:bg-blue-50 transition">Services</a>
+    <a href="#about" class="block px-6 py-3 text-gray-700 hover:bg-blue-50 transition">About</a>
+    <a href="#contact" class="block px-6 py-3 text-gray-700 hover:bg-blue-50 transition">Contact</a>
+    <a href="#login" class="block px-6 py-3 text-white bg-blue-600 hover:bg-blue-700 transition rounded-b-md text-center font-medium">Sign In</a>
+  </div>
+</header>
+
+<!-- 🌟 Mobile Menu Script -->
+<script>
+  const menuBtn = document.getElementById('menu-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuBtn.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+  });
+</script>
+
+
+<!-- 🌐 Section 1 -->
+<div class="flex flex-col md:flex-row min-h-screen mt-24" data-aos="fade-up">
+  <!-- Left Side - Text Content -->
+  <div
+    class="w-full md:w-1/2 bg-gradient-to-br from-sky-400 via-blue-500 to-blue-600 flex items-center justify-center p-8 md:p-16">
+    <div class="text-white max-w-xl text-center md:text-left" data-aos="fade-right">
+      <p class="text-lg mb-4 font-medium opacity-90 tracking-wide">
+        Big Opportunity for Your Business
+      </p>
+      <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+        Let’s Grow Your Business with <span class="text-yellow-300">JupiterX</span>
+      </h1>
+      <p class="text-white/90 text-base md:text-lg mb-8">
+        Empowering your brand with innovation, strategy, and technology to achieve global success.
+      </p>
+
+      <!-- Buttons -->
+      <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start" data-aos="fade-up">
+        <a href="#services"
+          class="px-8 py-3 bg-white text-blue-600 rounded-full font-semibold hover:bg-blue-50 hover:scale-105 transition-all duration-300 shadow-md">
+          Our Services
+        </a>
+        <a href="#about"
+          class="px-8 py-3 bg-blue-700 text-white rounded-full font-semibold hover:bg-blue-800 hover:scale-105 transition-all duration-300 shadow-md">
+          Learn More
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Right Side - Image Content -->
+  <div class="w-full md:w-1/2 bg-gray-100 flex items-center justify-center" data-aos="fade-left">
+    <div class="w-full h-full">
+      <img src="https://images.pexels.com/photos/3184418/pexels-photo-3184418.jpeg"
+        alt="Business professionals shaking hands" class="w-full h-full object-cover" />
+    </div>
+  </div>
+</div>
+
+
+  <!-- 🌐 Section 2 -->
+  <div class="relative min-h-screen flex flex-col justify-center bg-gradient-to-br from-white to-blue-50 overflow-hidden" data-aos="fade-up">
+    <!-- Background Gradient Shape -->
+    <div
+      class="absolute top-0 right-0 w-full md:w-1/2 h-full bg-gradient-to-br from-blue-500 to-indigo-700 transform -skew-y-6 md:-skew-x-12 origin-top-right opacity-90 md:opacity-100 z-0">
+    </div>
+
+    <!-- Main Container -->
+    <div class="container mx-auto px-6 sm:px-8 md:px-12 relative z-10">
+      <div class="flex flex-col-reverse md:flex-row items-center justify-between">
+        <!-- Text Content -->
+        <div class="w-full md:w-1/2 text-center md:text-left pr-0 md:pr-12 mt-10 md:mt-0" data-aos="fade-right">
+          <h1 class="text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+            JupiterX Services
+          </h1>
+          <h2 class="text-3xl md:text-4xl font-bold text-blue-600 mb-6 capitalize">
+            Best in the World
+          </h2>
+          <p class="text-gray-600 mb-8 max-w-md mx-auto md:mx-0">
+            We provide world-class solutions that help you stand out in the digital era — blending
+            creativity, technology, and strategy to achieve measurable growth.
+          </p>
+
+          <!-- Call to Action Buttons -->
+          <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start" data-aos="fade-up">
+            <a href="#services"
+              class="px-6 py-3 bg-white text-blue-600 border border-blue-200 rounded-lg hover:bg-blue-50 hover:scale-105 transition duration-300 shadow-md">
+              View Services
+            </a>
+            <a href="#contact"
+              class="px-6 py-3 bg-blue-600 text-white rounded-lg hover:bg-blue-700 hover:scale-105 transition duration-300 shadow-md">
+              Contact Us
+            </a>
+          </div>
+        </div>
+
+        <!-- Image Content -->
+        <div class="w-full md:w-1/2 mb-8 md:mb-0 flex justify-center" data-aos="fade-left">
+          <div class="relative">
+            <div class="absolute -right-8 -top-8 w-40 h-40 bg-blue-400 rounded-full opacity-20 blur-2xl"></div>
+            <div class="relative z-10">
+              <img src="https://images.pexels.com/photos/4476375/pexels-photo-4476375.jpeg"
+                alt="Medical professional"
+                class="w-full max-w-sm sm:max-w-md rounded-lg shadow-xl transform hover:scale-105 transition duration-300 object-cover" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Initialize AOS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+
+<script>
+  AOS.init({
+    duration: 1000, // animation duration in ms
+    once: true      // animate only once when scrolled into view
+  });
+</script>
+
+
+</body>
+
+
+
+
+</html>
